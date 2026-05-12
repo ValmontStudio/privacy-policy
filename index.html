@@ -1,1 +1,314 @@
-aaaa
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Inglesize</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter','Segoe UI',system-ui,sans-serif;background:#050507;color:#B0B0B8;line-height:1.7;padding:20px}
+.container{max-width:800px;margin:0 auto;padding:20px}
+h1{color:#00E676;font-size:28px;margin-bottom:8px;letter-spacing:-0.5px}
+h2{color:#F5F5F7;font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)}
+h3{color:#F5F5F7;font-size:16px;margin:20px 0 8px}
+p,li{font-size:14px;margin-bottom:10px}
+ul{padding-left:24px}
+li{margin-bottom:6px}
+a{color:#448AFF;text-decoration:none}
+a:hover{text-decoration:underline}
+.badge{display:inline-block;padding:4px 10px;border-radius:8px;font-size:11px;font-weight:700;letter-spacing:1px}
+.updated{color:#6B6B78;font-size:12px;margin-bottom:24px}
+.lang-switcher{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.lang-btn{padding:8px 16px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);background:#12121A;color:#B0B0B8;cursor:pointer;font-size:12px;font-weight:700;letter-spacing:1px;transition:all .2s}
+.lang-btn.active,.lang-btn:hover{background:#00E676;color:#050507;border-color:#00E676}
+.section{background:#12121A;border-radius:16px;padding:20px;margin-bottom:16px;border:1px solid rgba(255,255,255,0.04)}
+.highlight{background:rgba(0,230,118,0.08);border-left:3px solid #00E676;padding:12px 16px;border-radius:0 12px 12px 0;margin:12px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.04);font-size:13px}
+th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacing:0.5px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="lang-switcher">
+<button class="lang-btn active" onclick="setLang('pt')">Português</button>
+<button class="lang-btn" onclick="setLang('en')">English</button>
+<button class="lang-btn" onclick="setLang('es')">Español</button>
+</div>
+
+<!-- PORTUGUÊS -->
+<div id="lang-pt">
+<h1>Política de Privacidade</h1>
+<p class="updated">Última atualização: 12 de maio de 2026</p>
+<p>A <strong>Valmont Studio</strong> ("nós") opera o aplicativo <strong>Inglesize</strong>. Esta política descreve como coletamos, usamos e protegemos suas informações ao utilizar nosso aplicativo.</p>
+
+<h2>1. Informações que Coletamos</h2>
+<div class="section">
+<h3>1.1 Dados Armazenados Localmente</h3>
+<p>O Inglesize armazena dados exclusivamente no seu dispositivo via SharedPreferences:</p>
+<table>
+<tr><th>Dado</th><th>Finalidade</th></tr>
+<tr><td>Progresso diário de atividades</td><td>Controlar limite gratuito (5/dia)</td></tr>
+<tr><td>Contagem de streak (dias consecutivos)</td><td>Motivação e gamificação</td></tr>
+<tr><td>XP e nível do usuário</td><td>Sistema de progressão</td></tr>
+<tr><td>Status de onboarding</td><td>Não repetir tutorial</td></tr>
+<tr><td>Lições completadas</td><td>Evitar conteúdo repetido</td></tr>
+<tr><td>Status Pro (compra)</td><td>Desbloquear recursos premium</td></tr>
+<tr><td>Anúncios assistidos hoje</td><td>Controlar limite de ads diários</td></tr>
+</table>
+<div class="highlight">Esses dados nunca saem do seu dispositivo. Não possuímos servidores que armazenem seus dados pessoais.</div>
+
+<h3>1.2 Permissões do Dispositivo</h3>
+<table>
+<tr><th>Permissão</th><th>Uso</th></tr>
+<tr><td>Microfone (RECORD_AUDIO)</td><td>Reconhecimento de voz para prática de pronúncia (Speech-to-Text)</td></tr>
+<tr><td>Internet</td><td>Exibição de anúncios (AdMob), compras in-app (Google Play Billing) e síntese de voz</td></tr>
+</table>
+<p>O áudio captado pelo microfone é processado localmente pelo motor de Speech-to-Text do dispositivo e <strong>não é enviado para nossos servidores</strong>. O processamento pode utilizar serviços da Google conforme as políticas do sistema operacional.</p>
+</div>
+
+<h2>2. Serviços de Terceiros</h2>
+<div class="section">
+<h3>2.1 Google AdMob</h3>
+<p>Utilizamos o Google AdMob para exibir anúncios (Banner, Rewarded e Interstitial) a usuários do plano gratuito. O AdMob pode coletar:</p>
+<ul>
+<li>Identificadores de publicidade do dispositivo (GAID/IDFA)</li>
+<li>Endereço IP</li>
+<li>Informações do dispositivo (modelo, SO, idioma)</li>
+<li>Dados de interação com anúncios</li>
+</ul>
+<p>Política do Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+
+<h3>2.2 Google Play Billing</h3>
+<p>Compras in-app (Inglesize Pro) são processadas pelo Google Play. Não temos acesso a dados de pagamento (cartão de crédito, etc).</p>
+
+<h3>2.3 Speech-to-Text (Google)</h3>
+<p>O reconhecimento de voz utiliza o motor nativo do dispositivo. Em dispositivos Android, o áudio pode ser processado pelos serviços da Google conforme as configurações do usuário.</p>
+
+<h3>2.4 Text-to-Speech (Flutter TTS)</h3>
+<p>A síntese de voz para pronúncia utiliza o motor TTS nativo do dispositivo. Nenhum dado é enviado para servidores externos além do processamento padrão do sistema operacional.</p>
+</div>
+
+<h2>3. Uso das Informações</h2>
+<div class="section">
+<p>Utilizamos as informações coletadas para:</p>
+<ul>
+<li>Fornecer e manter a funcionalidade do aplicativo</li>
+<li>Personalizar sua experiência de aprendizado (progresso, dificuldade)</li>
+<li>Exibir anúncios relevantes (apenas plano gratuito)</li>
+<li>Processar compras in-app</li>
+<li>Melhorar nosso aplicativo</li>
+</ul>
+</div>
+
+<h2>4. Compartilhamento de Dados</h2>
+<div class="section">
+<p><strong>Não vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros</strong>, exceto:</p>
+<ul>
+<li>Google AdMob: conforme descrito na seção 2.1</li>
+<li>Google Play: para processamento de compras</li>
+<li>Obrigações legais: quando exigido por lei</li>
+</ul>
+</div>
+
+<h2>5. Retenção e Exclusão de Dados</h2>
+<div class="section">
+<p>Todos os dados são armazenados localmente no dispositivo. Você pode excluí-los a qualquer momento:</p>
+<ul>
+<li><strong>Android:</strong> Configurações → Apps → Inglesize → Limpar dados</li>
+<li><strong>Desinstalar o app</strong> remove todos os dados automaticamente</li>
+</ul>
+</div>
+
+<h2>6. Segurança</h2>
+<div class="section">
+<p>Empregamos medidas razoáveis para proteger suas informações. Como os dados são armazenados localmente, a segurança depende principalmente das proteções do seu dispositivo (PIN, biometria, criptografia).</p>
+</div>
+
+<h2>7. Menores de Idade</h2>
+<div class="section">
+<p>O Inglesize não é direcionado a menores de 13 anos. Não coletamos intencionalmente dados de crianças. Se você acredita que uma criança nos forneceu dados, entre em contato para que possamos removê-los.</p>
+</div>
+
+<h2>8. Seus Direitos (LGPD / GDPR)</h2>
+<div class="section">
+<p>Em conformidade com a Lei Geral de Proteção de Dados (LGPD — Brasil) e o Regulamento Geral de Proteção de Dados (GDPR — UE), você tem direito a:</p>
+<ul>
+<li><strong>Acesso:</strong> Solicitar quais dados temos sobre você</li>
+<li><strong>Correção:</strong> Corrigir dados imprecisos</li>
+<li><strong>Exclusão:</strong> Solicitar a exclusão dos seus dados</li>
+<li><strong>Portabilidade:</strong> Receber seus dados em formato legível</li>
+<li><strong>Revogação:</strong> Revogar consentimento a qualquer momento</li>
+</ul>
+<p>Como armazenamos dados apenas localmente, a maioria desses direitos pode ser exercida diretamente pelo dispositivo (limpando dados do app).</p>
+</div>
+
+<h2>9. Alterações nesta Política</h2>
+<div class="section">
+<p>Podemos atualizar esta política periodicamente. Notificaremos sobre alterações significativas por meio de um aviso no aplicativo. O uso continuado do app após alterações constitui aceitação da nova política.</p>
+</div>
+
+<h2>10. Contato</h2>
+<div class="section">
+<p>Para dúvidas sobre esta política de privacidade, entre em contato:</p>
+<p><strong>Valmont Studio</strong><br>
+E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
+</div>
+</div>
+
+<!-- ENGLISH -->
+<div id="lang-en" style="display:none">
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: May 12, 2026</p>
+<p><strong>Valmont Studio</strong> ("we") operates the <strong>Inglesize</strong> application. This policy describes how we collect, use, and protect your information.</p>
+
+<h2>1. Information We Collect</h2>
+<div class="section">
+<h3>1.1 Locally Stored Data</h3>
+<p>Inglesize stores data exclusively on your device via SharedPreferences:</p>
+<table>
+<tr><th>Data</th><th>Purpose</th></tr>
+<tr><td>Daily activity progress</td><td>Free plan limit control (5/day)</td></tr>
+<tr><td>Streak count</td><td>Motivation and gamification</td></tr>
+<tr><td>XP and user level</td><td>Progression system</td></tr>
+<tr><td>Onboarding status</td><td>Avoid repeating tutorial</td></tr>
+<tr><td>Completed lessons</td><td>Avoid repeated content</td></tr>
+<tr><td>Pro status</td><td>Unlock premium features</td></tr>
+<tr><td>Ads watched today</td><td>Daily ad limit control</td></tr>
+</table>
+<div class="highlight">This data never leaves your device. We do not operate servers that store your personal data.</div>
+
+<h3>1.2 Device Permissions</h3>
+<table>
+<tr><th>Permission</th><th>Usage</th></tr>
+<tr><td>Microphone (RECORD_AUDIO)</td><td>Voice recognition for pronunciation practice (Speech-to-Text)</td></tr>
+<tr><td>Internet</td><td>Ad display (AdMob), in-app purchases (Google Play Billing), and text-to-speech</td></tr>
+</table>
+<p>Microphone audio is processed locally by the device's Speech-to-Text engine and is <strong>not sent to our servers</strong>.</p>
+</div>
+
+<h2>2. Third-Party Services</h2>
+<div class="section">
+<h3>2.1 Google AdMob</h3>
+<p>We use Google AdMob to display ads (Banner, Rewarded, Interstitial) to free plan users. AdMob may collect advertising identifiers, IP address, device info, and ad interaction data.</p>
+<p>Google Policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+<h3>2.2 Google Play Billing</h3>
+<p>In-app purchases are processed by Google Play. We have no access to payment data.</p>
+<h3>2.3 Speech-to-Text & Text-to-Speech</h3>
+<p>Voice recognition and synthesis use the device's native engine. On Android, audio may be processed by Google services per user settings.</p>
+</div>
+
+<h2>3. Data Usage</h2>
+<div class="section">
+<ul>
+<li>Provide and maintain app functionality</li>
+<li>Personalize your learning experience</li>
+<li>Display relevant ads (free plan only)</li>
+<li>Process in-app purchases</li>
+</ul>
+</div>
+
+<h2>4. Data Sharing</h2>
+<div class="section">
+<p><strong>We do not sell, rent, or share your personal data</strong>, except via Google AdMob (section 2.1), Google Play (purchases), or legal obligations.</p>
+</div>
+
+<h2>5. Data Retention & Deletion</h2>
+<div class="section">
+<p>All data is stored locally. Delete it anytime: Settings → Apps → Inglesize → Clear data, or uninstall the app.</p>
+</div>
+
+<h2>6. Children's Privacy</h2>
+<div class="section">
+<p>Inglesize is not directed at children under 13. We do not knowingly collect data from children.</p>
+</div>
+
+<h2>7. Your Rights (LGPD / GDPR)</h2>
+<div class="section">
+<p>You have the right to access, correct, delete, and port your data. Since data is stored locally, these rights can be exercised directly on your device.</p>
+</div>
+
+<h2>8. Contact</h2>
+<div class="section">
+<p><strong>Valmont Studio</strong><br>Email: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
+</div>
+</div>
+
+<!-- ESPAÑOL -->
+<div id="lang-es" style="display:none">
+<h1>Política de Privacidad</h1>
+<p class="updated">Última actualización: 12 de mayo de 2026</p>
+<p><strong>Valmont Studio</strong> ("nosotros") opera la aplicación <strong>Inglesize</strong>. Esta política describe cómo recopilamos, usamos y protegemos su información.</p>
+
+<h2>1. Información que Recopilamos</h2>
+<div class="section">
+<h3>1.1 Datos Almacenados Localmente</h3>
+<p>Inglesize almacena datos exclusivamente en su dispositivo:</p>
+<table>
+<tr><th>Dato</th><th>Finalidad</th></tr>
+<tr><td>Progreso diario</td><td>Control del límite gratuito (5/día)</td></tr>
+<tr><td>Racha de días consecutivos</td><td>Motivación y gamificación</td></tr>
+<tr><td>XP y nivel</td><td>Sistema de progresión</td></tr>
+<tr><td>Estado de onboarding</td><td>No repetir tutorial</td></tr>
+<tr><td>Lecciones completadas</td><td>Evitar contenido repetido</td></tr>
+<tr><td>Estado Pro</td><td>Desbloquear funciones premium</td></tr>
+<tr><td>Anuncios vistos hoy</td><td>Control de límite de anuncios</td></tr>
+</table>
+<div class="highlight">Estos datos nunca salen de su dispositivo. No operamos servidores que almacenen sus datos personales.</div>
+
+<h3>1.2 Permisos del Dispositivo</h3>
+<table>
+<tr><th>Permiso</th><th>Uso</th></tr>
+<tr><td>Micrófono (RECORD_AUDIO)</td><td>Reconocimiento de voz para práctica de pronunciación</td></tr>
+<tr><td>Internet</td><td>Anuncios (AdMob), compras in-app y síntesis de voz</td></tr>
+</table>
+</div>
+
+<h2>2. Servicios de Terceros</h2>
+<div class="section">
+<p><strong>Google AdMob:</strong> Anuncios para usuarios gratuitos. Puede recopilar identificadores publicitarios, IP y datos del dispositivo.</p>
+<p><strong>Google Play Billing:</strong> Procesamiento de compras. No tenemos acceso a datos de pago.</p>
+<p><strong>Speech-to-Text / TTS:</strong> Motor nativo del dispositivo.</p>
+<p>Política de Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+</div>
+
+<h2>3. Uso y Compartición de Datos</h2>
+<div class="section">
+<p><strong>No vendemos ni compartimos sus datos personales</strong>, excepto a través de Google AdMob, Google Play o por obligaciones legales.</p>
+</div>
+
+<h2>4. Retención y Eliminación</h2>
+<div class="section">
+<p>Todos los datos son locales. Elimínelos en: Configuración → Apps → Inglesize → Borrar datos, o desinstale la app.</p>
+</div>
+
+<h2>5. Menores de Edad</h2>
+<div class="section">
+<p>Inglesize no está dirigido a menores de 13 años.</p>
+</div>
+
+<h2>6. Sus Derechos (LGPD / GDPR)</h2>
+<div class="section">
+<p>Tiene derecho a acceder, corregir, eliminar y portar sus datos. Como los datos son locales, estos derechos se ejercen directamente en su dispositivo.</p>
+</div>
+
+<h2>7. Contacto</h2>
+<div class="section">
+<p><strong>Valmont Studio</strong><br>Email: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
+</div>
+</div>
+
+</div>
+
+<script>
+function setLang(lang){
+document.getElementById('lang-pt').style.display=lang==='pt'?'block':'none';
+document.getElementById('lang-en').style.display=lang==='en'?'block':'none';
+document.getElementById('lang-es').style.display=lang==='es'?'block':'none';
+document.querySelectorAll('.lang-btn').forEach(b=>{b.classList.remove('active')});
+event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
