@@ -40,7 +40,7 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <!-- PORTUGUÊS -->
 <div id="lang-pt">
 <h1>Política de Privacidade</h1>
-<p class="updated">Última atualização: 12 de maio de 2026</p>
+<p class="updated">Última atualização: 13 de maio de 2026</p>
 <p>A <strong>Valmont Studio</strong> ("nós") opera o aplicativo <strong>Inglesize</strong>. Esta política descreve como coletamos, usamos e protegemos suas informações ao utilizar nosso aplicativo.</p>
 
 <h2>1. Informações que Coletamos</h2>
@@ -57,7 +57,7 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <tr><td>Status Pro (compra)</td><td>Desbloquear recursos premium</td></tr>
 <tr><td>Anúncios assistidos hoje</td><td>Controlar limite de ads diários</td></tr>
 </table>
-<div class="highlight">Esses dados nunca saem do seu dispositivo. Não possuímos servidores que armazenem seus dados pessoais.</div>
+<div class="highlight">Esses dados nunca saem do seu dispositivo. Não possuímos servidores que armazenem seus dados pessoais. Eventos de uso anônimos (como abertura do app e conclusão de lições) são enviados ao Google Analytics para fins de melhoria do produto.</div>
 
 <h3>1.2 Permissões do Dispositivo</h3>
 <table>
@@ -65,7 +65,7 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <tr><td>Microfone (RECORD_AUDIO)</td><td>Reconhecimento de voz para prática de pronúncia (Speech-to-Text)</td></tr>
 <tr><td>Internet</td><td>Exibição de anúncios (AdMob), compras in-app (Google Play Billing) e síntese de voz</td></tr>
 </table>
-<p>O áudio captado pelo microfone é processado localmente pelo motor de Speech-to-Text do dispositivo e <strong>não é enviado para nossos servidores</strong>. O processamento pode utilizar serviços da Google conforme as políticas do sistema operacional.</p>
+<p>O áudio captado pelo microfone é processado localmente pelo motor de Speech-to-Text do dispositivo. <strong>O áudio é processado exclusivamente no dispositivo e não é armazenado ou transmitido.</strong> O microfone é utilizado apenas quando o usuário ativa explicitamente o recurso de voz.</p>
 </div>
 
 <h2>2. Serviços de Terceiros</h2>
@@ -73,12 +73,12 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <h3>2.1 Google AdMob</h3>
 <p>Utilizamos o Google AdMob para exibir anúncios (Banner, Rewarded e Interstitial) a usuários do plano gratuito. O AdMob pode coletar:</p>
 <ul>
-<li>Identificadores de publicidade do dispositivo (GAID/IDFA)</li>
+<li>Identificadores de publicidade do dispositivo (GAID/IDFA) — used for advertising purposes only</li>
 <li>Endereço IP</li>
 <li>Informações do dispositivo (modelo, SO, idioma)</li>
 <li>Dados de interação com anúncios</li>
 </ul>
-<p>Política do Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+<p>Política do Google: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
 
 <h3>2.2 Google Play Billing</h3>
 <p>Compras in-app (Inglesize Pro) são processadas pelo Google Play. Não temos acesso a dados de pagamento (cartão de crédito, etc).</p>
@@ -88,6 +88,18 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 
 <h3>2.4 Text-to-Speech (Flutter TTS)</h3>
 <p>A síntese de voz para pronúncia utiliza o motor TTS nativo do dispositivo. Nenhum dado é enviado para servidores externos além do processamento padrão do sistema operacional.</p>
+
+<h3>2.5 Google Analytics for Firebase</h3>
+<p>Utilizamos o Google Analytics for Firebase para coletar dados <strong>anônimos</strong> de uso do aplicativo, como:</p>
+<ul>
+<li>Abertura do app</li>
+<li>Início e conclusão de atividades (quiz, pronúncia, flashcards)</li>
+<li>Dias consecutivos de uso (streak)</li>
+<li>Visualizações da tela premium</li>
+<li>Impressões e cliques em anúncios</li>
+</ul>
+<p>Esses dados <strong>não contêm informações pessoais identificáveis</strong> e são utilizados exclusivamente para melhorar a experiência do usuário e entender padrões de uso.</p>
+<p>Política do Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></p>
 </div>
 
 <h2>3. Uso das Informações</h2>
@@ -98,6 +110,7 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <li>Personalizar sua experiência de aprendizado (progresso, dificuldade)</li>
 <li>Exibir anúncios relevantes (apenas plano gratuito)</li>
 <li>Processar compras in-app</li>
+<li>Analisar padrões de uso anônimos para melhorar o produto (via Google Analytics)</li>
 <li>Melhorar nosso aplicativo</li>
 </ul>
 </div>
@@ -107,6 +120,7 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <p><strong>Não vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros</strong>, exceto:</p>
 <ul>
 <li>Google AdMob: conforme descrito na seção 2.1</li>
+<li>Google Analytics for Firebase: dados anônimos de uso (seção 2.5)</li>
 <li>Google Play: para processamento de compras</li>
 <li>Obrigações legais: quando exigido por lei</li>
 </ul>
@@ -149,7 +163,20 @@ th{color:#F5F5F7;font-weight:700;background:#1A1A25;font-size:12px;letter-spacin
 <p>Podemos atualizar esta política periodicamente. Notificaremos sobre alterações significativas por meio de um aviso no aplicativo. O uso continuado do app após alterações constitui aceitação da nova política.</p>
 </div>
 
-<h2>10. Contato</h2>
+<h2>10. Segurança de Dados (Data Safety)</h2>
+<div class="section">
+<table>
+<tr><th>Item</th><th>Status</th><th>Detalhes</th></tr>
+<tr><td>Coleta de Dados</td><td>Sim</td><td>ID de publicidade (GAID) e eventos anônimos de uso</td></tr>
+<tr><td>Dados Pessoais</td><td>Não</td><td>Nenhum dado pessoal é coletado</td></tr>
+<tr><td>Compartilhamento</td><td>Sim</td><td>AdMob (anúncios) e Google Analytics (uso anônimo)</td></tr>
+<tr><td>Finalidade</td><td>Monetização + Analytics</td><td>Anúncios e melhoria do produto</td></tr>
+<tr><td>Armazenamento</td><td>Local + Firebase</td><td>Dados de progresso locais; eventos anônimos no Firebase</td></tr>
+</table>
+<p style="font-size: 12px; margin-top: 10px;"><em>We comply with Google Play Developer Policies and applicable privacy regulations.</em></p>
+</div>
+
+<h2>11. Contato</h2>
 <div class="section">
 <p>Para dúvidas sobre esta política de privacidade, entre em contato:</p>
 <p><strong>Valmont Studio</strong><br>
@@ -160,7 +187,7 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <!-- ENGLISH -->
 <div id="lang-en" style="display:none">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: May 12, 2026</p>
+<p class="updated">Last updated: May 13, 2026</p>
 <p><strong>Valmont Studio</strong> ("we") operates the <strong>Inglesize</strong> application. This policy describes how we collect, use, and protect your information.</p>
 
 <h2>1. Information We Collect</h2>
@@ -177,7 +204,7 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <tr><td>Pro status</td><td>Unlock premium features</td></tr>
 <tr><td>Ads watched today</td><td>Daily ad limit control</td></tr>
 </table>
-<div class="highlight">This data never leaves your device. We do not operate servers that store your personal data.</div>
+<div class="highlight">This data never leaves your device. We do not operate servers that store your personal data. Anonymous usage events (such as app opens and lesson completions) are sent to Google Analytics for product improvement.</div>
 
 <h3>1.2 Device Permissions</h3>
 <table>
@@ -185,18 +212,29 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <tr><td>Microphone (RECORD_AUDIO)</td><td>Voice recognition for pronunciation practice (Speech-to-Text)</td></tr>
 <tr><td>Internet</td><td>Ad display (AdMob), in-app purchases (Google Play Billing), and text-to-speech</td></tr>
 </table>
-<p>Microphone audio is processed locally by the device's Speech-to-Text engine and is <strong>not sent to our servers</strong>.</p>
+<p>Microphone audio is processed locally by the device's Speech-to-Text engine. <strong>Audio is processed on-device only and is not stored or transmitted.</strong> Microphone is only used when user explicitly activates voice feature.</p>
 </div>
 
 <h2>2. Third-Party Services</h2>
 <div class="section">
 <h3>2.1 Google AdMob</h3>
-<p>We use Google AdMob to display ads (Banner, Rewarded, Interstitial) to free plan users. AdMob may collect advertising identifiers, IP address, device info, and ad interaction data.</p>
-<p>Google Policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+<p>We use Google AdMob to display ads (Banner, Rewarded, Interstitial) to free plan users. AdMob may collect advertising identifiers (GAID/IDFA — used for advertising purposes only), IP address, device info, and ad interaction data.</p>
+<p>Google Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
 <h3>2.2 Google Play Billing</h3>
 <p>In-app purchases are processed by Google Play. We have no access to payment data.</p>
 <h3>2.3 Speech-to-Text & Text-to-Speech</h3>
 <p>Voice recognition and synthesis use the device's native engine. On Android, audio may be processed by Google services per user settings.</p>
+<h3>2.4 Google Analytics for Firebase</h3>
+<p>We use Google Analytics for Firebase to collect <strong>anonymous</strong> usage data such as:</p>
+<ul>
+<li>App opens</li>
+<li>Activity starts and completions (quiz, pronunciation, flashcards)</li>
+<li>Consecutive usage days (streak)</li>
+<li>Premium screen views</li>
+<li>Ad impressions and clicks</li>
+</ul>
+<p>This data <strong>does not contain personally identifiable information</strong> and is used solely to improve user experience and understand usage patterns.</p>
+<p>Firebase Privacy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></p>
 </div>
 
 <h2>3. Data Usage</h2>
@@ -206,12 +244,13 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <li>Personalize your learning experience</li>
 <li>Display relevant ads (free plan only)</li>
 <li>Process in-app purchases</li>
+<li>Analyze anonymous usage patterns to improve the product (via Google Analytics)</li>
 </ul>
 </div>
 
 <h2>4. Data Sharing</h2>
 <div class="section">
-<p><strong>We do not sell, rent, or share your personal data</strong>, except via Google AdMob (section 2.1), Google Play (purchases), or legal obligations.</p>
+<p><strong>We do not sell, rent, or share your personal data</strong>, except via Google AdMob (section 2.1), Google Analytics for Firebase (section 2.4), Google Play (purchases), or legal obligations.</p>
 </div>
 
 <h2>5. Data Retention & Deletion</h2>
@@ -229,7 +268,20 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <p>You have the right to access, correct, delete, and port your data. Since data is stored locally, these rights can be exercised directly on your device.</p>
 </div>
 
-<h2>8. Contact</h2>
+<h2>8. Data Safety</h2>
+<div class="section">
+<table>
+<tr><th>Item</th><th>Status</th><th>Details</th></tr>
+<tr><td>Data Collection</td><td>Yes</td><td>Advertising ID (GAID) and anonymous usage events</td></tr>
+<tr><td>Personal Data</td><td>No</td><td>No personal data collected</td></tr>
+<tr><td>Data Sharing</td><td>Yes</td><td>AdMob (ads) and Google Analytics (anonymous usage)</td></tr>
+<tr><td>Purpose</td><td>Advertising + Analytics</td><td>Ads and product improvement</td></tr>
+<tr><td>Storage</td><td>Local + Firebase</td><td>Progress data local; anonymous events on Firebase</td></tr>
+</table>
+<p style="font-size: 12px; margin-top: 10px;"><em>We comply with Google Play Developer Policies and applicable privacy regulations.</em></p>
+</div>
+
+<h2>9. Contact</h2>
 <div class="section">
 <p><strong>Valmont Studio</strong><br>Email: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 </div>
@@ -238,7 +290,7 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <!-- ESPAÑOL -->
 <div id="lang-es" style="display:none">
 <h1>Política de Privacidad</h1>
-<p class="updated">Última actualización: 12 de mayo de 2026</p>
+<p class="updated">Última actualización: 13 de mayo de 2026</p>
 <p><strong>Valmont Studio</strong> ("nosotros") opera la aplicación <strong>Inglesize</strong>. Esta política describe cómo recopilamos, usamos y protegemos su información.</p>
 
 <h2>1. Información que Recopilamos</h2>
@@ -255,7 +307,7 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <tr><td>Estado Pro</td><td>Desbloquear funciones premium</td></tr>
 <tr><td>Anuncios vistos hoy</td><td>Control de límite de anuncios</td></tr>
 </table>
-<div class="highlight">Estos datos nunca salen de su dispositivo. No operamos servidores que almacenen sus datos personales.</div>
+<div class="highlight">Estos datos nunca salen de su dispositivo. No operamos servidores que almacenen sus datos personales. Eventos de uso anónimos (como apertura de la app y finalización de lecciones) se envían a Google Analytics para mejorar el producto.</div>
 
 <h3>1.2 Permisos del Dispositivo</h3>
 <table>
@@ -263,19 +315,22 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <tr><td>Micrófono (RECORD_AUDIO)</td><td>Reconocimiento de voz para práctica de pronunciación</td></tr>
 <tr><td>Internet</td><td>Anuncios (AdMob), compras in-app y síntesis de voz</td></tr>
 </table>
+<p>El micrófono solo se utiliza cuando el usuario activa explícitamente la función de voz. <strong>El audio se procesa exclusivamente en el dispositivo y no se almacena ni se transmite.</strong></p>
 </div>
 
 <h2>2. Servicios de Terceros</h2>
 <div class="section">
-<p><strong>Google AdMob:</strong> Anuncios para usuarios gratuitos. Puede recopilar identificadores publicitarios, IP y datos del dispositivo.</p>
+<p><strong>Google AdMob:</strong> Anuncios para usuarios gratuitos. Puede recopilar identificadores publicitarios (GAID/IDFA — used for advertising purposes only), IP y datos del dispositivo.</p>
 <p><strong>Google Play Billing:</strong> Procesamiento de compras. No tenemos acceso a datos de pago.</p>
 <p><strong>Speech-to-Text / TTS:</strong> Motor nativo del dispositivo.</p>
-<p>Política de Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+<p>Política de Google: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+<p><strong>Google Analytics for Firebase:</strong> Recopilamos datos <strong>anónimos</strong> de uso (aperturas de app, inicio/finalización de actividades, días consecutivos, visualizaciones premium, impresiones de anuncios). Estos datos no contienen información personal identificable.</p>
+<p>Privacidad de Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></p>
 </div>
 
 <h2>3. Uso y Compartición de Datos</h2>
 <div class="section">
-<p><strong>No vendemos ni compartimos sus datos personales</strong>, excepto a través de Google AdMob, Google Play o por obligaciones legales.</p>
+<p><strong>No vendemos ni compartimos sus datos personales</strong>, excepto a través de Google AdMob, Google Analytics for Firebase, Google Play o por obligaciones legales.</p>
 </div>
 
 <h2>4. Retención y Eliminación</h2>
@@ -293,7 +348,20 @@ E-mail: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 <p>Tiene derecho a acceder, corregir, eliminar y portar sus datos. Como los datos son locales, estos derechos se ejercen directamente en su dispositivo.</p>
 </div>
 
-<h2>7. Contacto</h2>
+<h2>7. Seguridad de Datos (Data Safety)</h2>
+<div class="section">
+<table>
+<tr><th>Ítem</th><th>Estado</th><th>Detalles</th></tr>
+<tr><td>Recopilación</td><td>Sí</td><td>ID de publicidad (GAID) y eventos anónimos de uso</td></tr>
+<tr><td>Datos Personales</td><td>No</td><td>No se recopilan datos personales</td></tr>
+<tr><td>Compartición</td><td>Sí</td><td>AdMob (anuncios) y Google Analytics (uso anónimo)</td></tr>
+<tr><td>Finalidad</td><td>Publicidad + Analytics</td><td>Anuncios y mejora del producto</td></tr>
+<tr><td>Almacenamiento</td><td>Local + Firebase</td><td>Progreso local; eventos anónimos en Firebase</td></tr>
+</table>
+<p style="font-size: 12px; margin-top: 10px;"><em>We comply with Google Play Developer Policies and applicable privacy regulations.</em></p>
+</div>
+
+<h2>8. Contacto</h2>
 <div class="section">
 <p><strong>Valmont Studio</strong><br>Email: <a href="mailto:valmontstudio@gmail.com">valmontstudio@gmail.com</a></p>
 </div>
